@@ -14,7 +14,7 @@ uploaded = st.file_uploader("Upload CSV (Optional)", type="csv")
 if uploaded is not None:
     df = pd.read_csv(uploaded)
 else:
-    df = pd.read_csv("D:\\Machine learning\\data.csv")
+    df = pd.read_csv("data.csv")
 
 
 money_cols = [
